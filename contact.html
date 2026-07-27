@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinique de Santé Pour Tous</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+    <header>
+        <div class="container">
+            <div class="logo">
+              <img src="image/logo.png">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Nos services</a></li>
+                    <li><a href="details.html">Details Médecins</a></li>
+                    <li><a href="reservation.html">Prendre rendez-vous</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   
+    <section class="page-banner">
+        <div class="banner-content">
+            <h2>Contactez-nous</h2>
+            <p>Vous avez une question ou une suggestion ? Écrivez-nous ou venez nous rendre visite dès maintenant.</p>
+        </div>
+    </section>
+
+   
+    <section class="contact-section container">
+        <div class="contact-grid">
+            
+            
+            <div class="contact-info">
+                <h2>Informations sur la clinique</h2>
+                <p>Nous sommes toujours là pour répondre à vos besoins. N’hésitez pas à nous contacter par l’un des moyens suivants.</p>
+                
+                <div class="info-blocks">
+                    <div class="info-item">
+                        <span class="info-icon">🏠</span>
+                        <div>
+                            <h3>Notre Adresse:</h3>
+                            <p>#18, Cap-Haitien, Nord Haïti</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h3>Téléphone:</h3>
+                            <p>+509 4422-1518 / +509 3777-8888</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="info-icon">✉️</span>
+                        <div>
+                            <h3>E-mail:</h3>
+                            <p>polyclinique@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <div>
+                            <h3>Heures d’ouverture:</h3>
+                            <p>Lundi - Vendredi: 6:00 AM - 6:00 PM<br>Samedi: 8:00 AM - 4:00 PM<br><strong>Urgence: 24/7</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>Envoyer un message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Entrez votre nom:</label>
+                        <input type="text" id="contactName" placeholder="Ex: Etienne Guslyn" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactEmail">Entrez votre e-mail si vous en avez:</label>
+                        <input type="email" id="contactEmail" placeholder="Ex. etienne@gmail.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactSubject">Sujet du message:</label>
+                        <input type="text" id="contactSubject" placeholder="Eg. Demande d'information" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactMessage">Votre message:</label>
+                        <textarea id="contactMessage" rows="5" placeholder="Tapez votre message ici..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Envoyer le message</button>
+                </form>
+                
+              
+                <div id="contactSuccess" class="hidden-message">
+                    <div class="success-box">
+                        <h3>Merci pour votre message!!!</h3>
+                        <p>Nous vous répondrons dès que possible.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+  
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Clinique santé pour tous, tous droits réservés.</p>
+            <p>Développé par trois étudiants en sciences informatiques</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
